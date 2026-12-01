@@ -21,5 +21,11 @@ Times are Europe/Madrid. One row per post. Status: queued (pushed to parkcalm/ i
 | 2026-12-01 | b (7:00 PM) | tip | ink | ¿Con niños? Aparca fuera del centro. | - | peak day 1 Dec: family, park outside centre | queued |
 | 2026-12-02 | a (2:00 PM) | explainer | teal | Plazas libres, y cuánto fiarte del dato. | reco-card | data reliability / fresh data (reused shot) | queued |
 | 2026-12-02 | b (7:00 PM) | tip | cream | Baja al parking subterráneo. | - | Vialia underground open at Christmas | queued |
+| 2026-12-03 | a (2:00 PM) | explainer | ink | Elige un punto de las luces. | navidad-page | Christmas guide quick picks for light spots (reused shot) | queued |
+| 2026-12-03 | b (7:00 PM) | tip | teal | Sin cuenta y sin pagar. | - | free, no sign-up, browser/installable, 3 languages | queued |
+| 2026-12-04 | a (2:00 PM) | explainer | cream | Si tu coche no entra, aparca fuera. | zbe-check | ZBE label steers recommendations, 4 zones (reused shot) | queued |
+| 2026-12-04 | b (7:00 PM) | tip | ink | Desde mañana, cuatro días fuertes. | - | day before peak: 4 peak days 5–8 Dec | queued |
+| 2026-12-05 | a (2:00 PM) | explainer | teal | Aparca fuera y sigue en bus. | live-map | Bus mode, Vitrasa stops, park outside (reused shot) | queued |
+| 2026-12-05 | b (7:00 PM) | tip | cream | Hoy, llega antes de las cinco. | - | peak day 5 Dec: arrive before 17:00 | queued |
 
 Screenshots not yet used: none
