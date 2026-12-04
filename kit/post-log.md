@@ -27,5 +27,11 @@ Times are Europe/Madrid. One row per post. Status: queued (pushed to parkcalm/ i
 | 2026-12-04 | b (7:00 PM) | tip | ink | Desde mañana, cuatro días fuertes. | - | day before peak: 4 peak days 5–8 Dec | queued |
 | 2026-12-05 | a (2:00 PM) | explainer | teal | Aparca fuera y sigue en bus. | live-map | Bus mode, Vitrasa stops, park outside (reused shot) | queued |
 | 2026-12-05 | b (7:00 PM) | tip | cream | Hoy, llega antes de las cinco. | - | peak day 5 Dec: arrive before 17:00 | queued |
+| 2026-12-06 | a (2:00 PM) | explainer | ink | ¿No sabes tu etiqueta de la DGT? | zbe-page | how to find your DGT label (DGT link on ZBE page) (reused shot) | queued |
+| 2026-12-06 | b (7:00 PM) | tip | teal | Así se mueve hoy el centro. | - | peak day 6 Dec: 20 km/h, Baixada bus/taxi, cuts 17–21 | queued |
+| 2026-12-07 | a (2:00 PM) | explainer | cream | Datos abiertos, cada 15 minutos. | garage-list | data source: Concello open data every 15 min, 13 car parks (reused shot) | queued |
+| 2026-12-07 | b (7:00 PM) | tip | ink | Una hora de parking, según dónde. | - | peak day 7 Dec: hourly price comparison | queued |
+| 2026-12-08 | a (2:00 PM) | explainer | teal | Mira cuánto andarás desde el parking. | reco-card | walking time + Navegar button (reused shot) | queued |
+| 2026-12-08 | b (7:00 PM) | tip | cream | Hoy, último día fuerte hasta el 26 dic | - | peak day 8 Dec: last of run, next peak days | queued |
 
-Screenshots not yet used: none
+Screenshots not yet used: none (all 6 shots in kit\shots are cycling; reuse gap is now about 6 days, so more shots are needed)
