@@ -33,5 +33,11 @@ Times are Europe/Madrid. One row per post. Status: queued (pushed to parkcalm/ i
 | 2026-12-07 | b (7:00 PM) | tip | ink | Una hora de parking, según dónde. | - | peak day 7 Dec: hourly price comparison | queued |
 | 2026-12-08 | a (2:00 PM) | explainer | teal | Mira cuánto andarás desde el parking. | reco-card | walking time + Navegar button (reused shot) | queued |
 | 2026-12-08 | b (7:00 PM) | tip | cream | Hoy, último día fuerte hasta el 26 dic | - | peak day 8 Dec: last of run, next peak days | queued |
+| 2026-12-09 | a (2:00 PM) | explainer | ink | Busca por calle, plaza o sitio. | navidad-page | search by street/square/place in Christmas guide (reused shot) | queued |
+| 2026-12-09 | b (7:00 PM) | tip | teal | Lo gratis sigue gratis. Pro suma más. | - | ParkCalm Pro features and prices | queued |
+| 2026-12-10 | a (2:00 PM) | explainer | cream | ¿Aparcas en el borde de la ZBE? | zbe-check | ZBE perimeter streets not restricted, check zbe.vigo.org (reused shot) | queued |
+| 2026-12-10 | b (7:00 PM) | tip | ink | El plan de tráfico de Navidad sigue hasta el 10 ene | - | non-peak day: Christmas traffic plan until 10 Jan, next peak days | queued |
+| 2026-12-11 | a (2:00 PM) | explainer | teal | Busca tu destino desde el mapa. | live-map | search destination from the map (reused shot) | queued |
+| 2026-12-11 | b (7:00 PM) | tip | cream | ¿Más de dos horas? Mejor un parking. | - | zona azul 2h max on weekdays; longer stays use a car park (A Laxe) | queued |
 
-Screenshots not yet used: none (all 6 shots in kit\shots are cycling; reuse gap is now about 6 days, so more shots are needed)
+Screenshots not yet used: none (all 6 shots in kit\shots are cycling; reuse gap is down to 6 days, below the 7-day rule, so new shots are needed)
