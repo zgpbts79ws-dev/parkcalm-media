@@ -39,5 +39,11 @@ Times are Europe/Madrid. One row per post. Status: queued (pushed to parkcalm/ i
 | 2026-12-10 | b (7:00 PM) | tip | ink | El plan de tráfico de Navidad sigue hasta el 10 ene | - | non-peak day: Christmas traffic plan until 10 Jan, next peak days | queued |
 | 2026-12-11 | a (2:00 PM) | explainer | teal | Busca tu destino desde el mapa. | live-map | search destination from the map (reused shot) | queued |
 | 2026-12-11 | b (7:00 PM) | tip | cream | ¿Más de dos horas? Mejor un parking. | - | zona azul 2h max on weekdays; longer stays use a car park (A Laxe) | queued |
+| 2026-12-12 | a (2:00 PM) | explainer | ink | Sin etiqueta: multas desde septiembre de 2027. | zbe-page | ZBE: no-label cars get a letter now, fines from 10 Sep 2027 (reused shot, 6-day gap) | queued |
+| 2026-12-12 | b (7:00 PM) | tip | teal | Gratis junto al mar, si llegas pronto. | - | Christmas weekend: Beiramar/O Berbés/Jacinto Benavente free but fill early | queued |
+| 2026-12-13 | a (2:00 PM) | explainer | cream | Todas las plazas libres del centro, en un número. | garage-list | total free spaces across 13 car parks at top of list (reused shot, 6-day gap) | queued |
+| 2026-12-13 | b (7:00 PM) | tip | ink | Hecha en Vigo, por alguien que aparca aquí. | - | about ParkCalm: built by a Vigo driver, independent, uses Concello open data | queued |
+| 2026-12-14 | a (2:00 PM) | explainer | teal | Compras de Navidad sin dar vueltas. | reco-card | Christmas shopping use case for destination recommendation (reused shot, 6-day gap) | queued |
+| 2026-12-14 | b (7:00 PM) | tip | cream | Un mes de luces. Y aún queda casi otro. | - | one month since lights on 14 Nov; plan until 10 Jan; cuts 17-21, arrive before | queued |
 
-Screenshots not yet used: none (all 6 shots in kit\shots are cycling; reuse gap is down to 6 days, below the 7-day rule, so new shots are needed)
+Screenshots not yet used: none (all 6 shots in kit\shots are cycling; with only 6 shots the gap can't exceed 6 days, so the 7-day rule can't be met until Lew adds new shots)
