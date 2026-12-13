@@ -45,5 +45,11 @@ Times are Europe/Madrid. One row per post. Status: queued (pushed to parkcalm/ i
 | 2026-12-13 | b (7:00 PM) | tip | ink | Hecha en Vigo, por alguien que aparca aquí. | - | about ParkCalm: built by a Vigo driver, independent, uses Concello open data | queued |
 | 2026-12-14 | a (2:00 PM) | explainer | teal | Compras de Navidad sin dar vueltas. | reco-card | Christmas shopping use case for destination recommendation (reused shot, 6-day gap) | queued |
 | 2026-12-14 | b (7:00 PM) | tip | cream | Un mes de luces. Y aún queda casi otro. | - | one month since lights on 14 Nov; plan until 10 Jan; cuts 17-21, arrive before | queued |
+| 2026-12-15 | a (2:00 PM) | explainer | ink | Planea la tarde de luces desde el sofá. | navidad-page | plan the lights visit from home with the Christmas guide page (reused shot, 6-day gap) | queued |
+| 2026-12-15 | b (7:00 PM) | tip | teal | Mira el reloj antes de pagar. | - | zona azul weekday paid hours; 14-16 h midday gap is free | queued |
+| 2026-12-16 | a (2:00 PM) | explainer | cream | La ZBE de Vigo no es solo el centro. | zbe-check | ZBE has four zones (Centro, Praza de Portugal, Bouzas, Calvario); check by label (reused shot, 6-day gap) | queued |
+| 2026-12-16 | b (7:00 PM) | tip | ink | Aparca arriba y baja a las luces. | - | Christmas: park free at Monte de O Castro, walk or Vigo Vertical down to Porta do Sol | queued |
+| 2026-12-17 | a (2:00 PM) | explainer | teal | Antes de arrancar, un vistazo al mapa. | live-map | pre-departure map glance: likely-street-parking dots and ZBE outline (reused shot, 6-day gap) | queued |
+| 2026-12-17 | b (7:00 PM) | tip | cream | El último finde antes de Nochebuena. | - | Christmas: last weekend before Nochebuena (19-20 Dec), arrive before 17:00, check spaces | queued |
 
 Screenshots not yet used: none (all 6 shots in kit\shots are cycling; with only 6 shots the gap can't exceed 6 days, so the 7-day rule can't be met until Lew adds new shots)
