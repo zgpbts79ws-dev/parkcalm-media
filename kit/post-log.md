@@ -51,5 +51,11 @@ Times are Europe/Madrid. One row per post. Status: queued (pushed to parkcalm/ i
 | 2026-12-16 | b (7:00 PM) | tip | ink | Aparca arriba y baja a las luces. | - | Christmas: park free at Monte de O Castro, walk or Vigo Vertical down to Porta do Sol | queued |
 | 2026-12-17 | a (2:00 PM) | explainer | teal | Antes de arrancar, un vistazo al mapa. | live-map | pre-departure map glance: likely-street-parking dots and ZBE outline (reused shot, 6-day gap) | queued |
 | 2026-12-17 | b (7:00 PM) | tip | cream | El último finde antes de Nochebuena. | - | Christmas: last weekend before Nochebuena (19-20 Dec), arrive before 17:00, check spaces | queued |
+| 2026-12-18 | a (2:00 PM) | explainer | ink | La ZBE de Vigo, en una sola página. | zbe-page | ZBE page all in one: DGT label picker on top, zones map below (reused shot, 6-day gap) | queued |
+| 2026-12-18 | b (7:00 PM) | tip | teal | Un poco más lejos, aparcar es gratis. | - | free parking further out (Coia, Navia, Samil) then bus; Bus mode shows Vitrasa stops | queued |
+| 2026-12-19 | a (2:00 PM) | explainer | cream | Qué te cuenta cada tarjeta de parking. | garage-list | anatomy of a car-park card: free/total, how full, minutes, price per hour (reused shot, 6-day gap) | queued |
+| 2026-12-19 | b (7:00 PM) | tip | ink | Sábado de compras: mejor por la mañana. | - | Christmas: Saturday shopping in the morning before 17-21 cuts; zona azul free on Saturdays | queued |
+| 2026-12-20 | a (2:00 PM) | explainer | teal | Muchos parkings cerca. ParkCalm te propone uno. | reco-card | many car parks nearby, the best-option card suggests one (reused shot, 6-day gap) | queued |
+| 2026-12-20 | b (7:00 PM) | tip | cream | Quedan tres días fuertes. | - | Christmas: countdown of remaining peak days (26 Dec, 4 and 5 Jan), arrive before 17:00 | queued |
 
 Screenshots not yet used: none (all 6 shots in kit\shots are cycling; with only 6 shots the gap can't exceed 6 days, so the 7-day rule can't be met until Lew adds new shots)
