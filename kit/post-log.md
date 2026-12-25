@@ -67,5 +67,11 @@ Times are Europe/Madrid. One row per post. Status: queued (pushed to parkcalm/ i
 | 2026-12-25 | b (7:00 PM) | tip | teal | Mañana vuelve un día fuerte. | - | Christmas: day before peak day 26 Dec, cuts 17-21, arrive early and check spaces | queued |
 | 2026-12-26 | a (2:00 PM) | explainer | cream | Sábado 26: elige el parking con más sitio. | garage-list | peak day: use the car-park list to pick the one with most space | queued |
 | 2026-12-26 | b (7:00 PM) | tip | ink | Hoy, el último día fuerte del año. | - | Christmas peak day 26 Dec: last of the year, arrive before 17:00, next 4 and 5 Jan | queued |
+| 2026-12-27 | a (2:00 PM) | explainer | teal | ¿Será fácil aparcar? Mira la etiqueta. | reco-card | difficulty label «Fácil» on the best-option card, with walk minutes and data reliability (reused shot, 7-day gap) | queued |
+| 2026-12-27 | b (7:00 PM) | tip | cream | Semana entre fiestas: las luces siguen. | - | Christmas: week between holidays, no peak days until 4 Jan, 17-21 cuts continue | queued |
+| 2026-12-28 | a (2:00 PM) | explainer | ink | ¿Cena de Nochevieja en el centro? | navidad-page | Nochevieja dinner: search a street or square in the Christmas guide before leaving (reused shot, 6-day gap) | queued |
+| 2026-12-28 | b (7:00 PM) | tip | teal | ¿Tu coche no entra en la ZBE? Hay plan. | - | ParkCalm Pro ZBE plan: park outside, walk or bus in, alert on approach (Pro, first since 12-09) | queued |
+| 2026-12-29 | a (2:00 PM) | explainer | cream | Empieza 2027 sabiendo si tu coche entra. | zbe-check | new year: pick DGT label, four ZBE zones, fines from 10 Sep 2027 (reused shot, 6-day gap) | queued |
+| 2026-12-29 | b (7:00 PM) | tip | ink | En el centro, sin prisa. | - | Christmas: 20 km/h in the centre until 10 Jan, park and walk | queued |
 
-Screenshots not yet used: none (all 6 shots in kit\shots are cycling; this batch kept 7-day gaps only because 21 Dec had no posts; with 6 shots and one explainer a day the 7-day rule can't be met in a continuous run until Lew adds new shots)
+Screenshots not yet used: none (all 6 shots in kit\shots keep cycling; with 6 shots and one explainer a day the 7-day rule cannot be met in a continuous run, so 28-a and 29-a reuse shots at a 6-day gap until Lew adds new screenshots)
