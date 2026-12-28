@@ -73,5 +73,11 @@ Times are Europe/Madrid. One row per post. Status: queued (pushed to parkcalm/ i
 | 2026-12-28 | b (7:00 PM) | tip | teal | ¿Tu coche no entra en la ZBE? Hay plan. | - | ParkCalm Pro ZBE plan: park outside, walk or bus in, alert on approach (Pro, first since 12-09) | queued |
 | 2026-12-29 | a (2:00 PM) | explainer | cream | Empieza 2027 sabiendo si tu coche entra. | zbe-check | new year: pick DGT label, four ZBE zones, fines from 10 Sep 2027 (reused shot, 6-day gap) | queued |
 | 2026-12-29 | b (7:00 PM) | tip | ink | En el centro, sin prisa. | - | Christmas: 20 km/h in the centre until 10 Jan, park and walk | queued |
+| 2026-12-30 | a (2:00 PM) | explainer | teal | Elige qué quieres ver en el mapa. | live-map | map filter buttons Parking/Bus/Carga-Descarga/Comunidad, Bus shows Vitrasa stops (reused shot, 6-day gap) | queued |
+| 2026-12-30 | b (7:00 PM) | tip | cream | Ponla en tu pantalla de inicio. | - | install ParkCalm on the phone home screen for 2027 | queued |
+| 2026-12-31 | a (2:00 PM) | explainer | ink | ¿Tu destino está dentro de una ZBE? | zbe-page | ZBE page map of Vigo zones + DGT label picker (reused shot, 6-day gap) | queued |
+| 2026-12-31 | b (7:00 PM) | tip | teal | Si brindas, el coche se queda. | - | Christmas/Nochevieja: leave the car, taxi home, 1 Jan zona azul free | queued |
+| 2027-01-01 | a (2:00 PM) | explainer | cream | ¿El parking más barato? Ordena por precio. | garage-list | garage list sort-by-price button, card shows spaces/minutes/EUR per h (reused shot, 6-day gap) | queued |
+| 2027-01-01 | b (7:00 PM) | tip | ink | ¿Paseo en familia? Deja el coche fuera. | - | Christmas/New Year: park at O Castro or Samil, holiday zona azul free, traffic plan until 10 Jan | queued |
 
-Screenshots not yet used: none (all 6 shots in kit\shots keep cycling; with 6 shots and one explainer a day the 7-day rule cannot be met in a continuous run, so 28-a and 29-a reuse shots at a 6-day gap until Lew adds new screenshots)
+Screenshots not yet used: none (all 6 shots in kit\shots keep cycling; with 6 shots and one explainer a day the 7-day rule cannot be met in a continuous run, so 28-a to 01-a reuse shots at a 6-day gap until Lew adds new screenshots)
