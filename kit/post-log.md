@@ -79,5 +79,11 @@ Times are Europe/Madrid. One row per post. Status: queued (pushed to parkcalm/ i
 | 2026-12-31 | b (7:00 PM) | tip | teal | Si brindas, el coche se queda. | - | Christmas/Nochevieja: leave the car, taxi home, 1 Jan zona azul free | queued |
 | 2027-01-01 | a (2:00 PM) | explainer | cream | ¿El parking más barato? Ordena por precio. | garage-list | garage list sort-by-price button, card shows spaces/minutes/EUR per h (reused shot, 6-day gap) | queued |
 | 2027-01-01 | b (7:00 PM) | tip | ink | ¿Paseo en familia? Deja el coche fuera. | - | Christmas/New Year: park at O Castro or Samil, holiday zona azul free, traffic plan until 10 Jan | queued |
+| 2027-01-02 | a (2:00 PM) | explainer | teal | Solo te propone parkings con datos frescos. | reco-card | best-option card: reliability shown, stale car parks not recommended (reused shot, 6-day gap) | queued |
+| 2027-01-02 | b (7:00 PM) | tip | cream | En Vialia, aparca bajo tierra. | - | Christmas: Vialia outdoor for season-ticket holders/residents, underground ~1,200 spaces open | queued |
+| 2027-01-03 | a (2:00 PM) | explainer | ink | Toca un punto de las luces y aparca cerca. | navidad-page | Christmas guide quick picks (Porta do Sol, Compostela, Gran Vía, Príncipe, Vialia) to search parking (reused shot, 6-day gap) | queued |
+| 2027-01-03 | b (7:00 PM) | tip | teal | Lunes y martes, los últimos días fuertes. | - | Christmas, day before peak: 4 and 5 Jan, arrive before 17:00, zona azul paid again Monday | queued |
+| 2027-01-04 | a (2:00 PM) | explainer | cream | ¿Vuelves al trabajo en coche? Mira la ZBE. | zbe-check | back to work: pick DGT label, ZBE check for destination (reused shot, 6-day gap) | queued |
+| 2027-01-04 | b (7:00 PM) | tip | ink | Hoy es día fuerte, y también laborable. | - | Christmas peak day 4 Jan: arrive before 17:00, zona azul paid, possible filters Vialia/Urzáiz/Vía Norte, 5 Jan last peak | queued |
 
-Screenshots not yet used: none (all 6 shots in kit\shots keep cycling; with 6 shots and one explainer a day the 7-day rule cannot be met in a continuous run, so 28-a to 01-a reuse shots at a 6-day gap until Lew adds new screenshots)
+Screenshots not yet used: none (all 6 shots in kit\shots keep cycling; with 6 shots and one explainer a day the 7-day rule cannot be met in a continuous run, so 28-a to 04-a reuse shots at a 6-day gap until Lew adds new screenshots)
