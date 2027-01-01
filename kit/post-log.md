@@ -85,5 +85,7 @@ Times are Europe/Madrid. One row per post. Status: queued (pushed to parkcalm/ i
 | 2027-01-03 | b (7:00 PM) | tip | teal | Lunes y martes, los últimos días fuertes. | - | Christmas, day before peak: 4 and 5 Jan, arrive before 17:00, zona azul paid again Monday | queued |
 | 2027-01-04 | a (2:00 PM) | explainer | cream | ¿Vuelves al trabajo en coche? Mira la ZBE. | zbe-check | back to work: pick DGT label, ZBE check for destination (reused shot, 6-day gap) | queued |
 | 2027-01-04 | b (7:00 PM) | tip | ink | Hoy es día fuerte, y también laborable. | - | Christmas peak day 4 Jan: arrive before 17:00, zona azul paid, possible filters Vialia/Urzáiz/Vía Norte, 5 Jan last peak | queued |
+| 2027-01-05 | a (2:00 PM) | explainer | teal | ¿Calle o parking? Míralo antes de salir. | live-map | street vs car park: coloured street-parking circles and ZBE line, then go to a car park with space (reused shot, 6-day gap) | queued |
+| 2027-01-05 | b (7:00 PM) | tip | cream | Último día fuerte de las fiestas. | - | Christmas peak day 5 Jan (last): arrive before 17:00, check spaces, family park at O Castro/Samil, 6 Jan holiday zona azul free | queued |
 
-Screenshots not yet used: none (all 6 shots in kit\shots keep cycling; with 6 shots and one explainer a day the 7-day rule cannot be met in a continuous run, so 28-a to 04-a reuse shots at a 6-day gap until Lew adds new screenshots)
+Screenshots not yet used: none (all 6 shots in kit\shots keep cycling; with 6 shots and one explainer a day the 7-day rule cannot be met in a continuous run, so 28-a to 05-a reuse shots at a 6-day gap until Lew adds new screenshots)
